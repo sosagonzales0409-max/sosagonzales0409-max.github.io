@@ -5,280 +5,361 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Luis Sosa | Frontend Developer | React Native & React</title>
   <meta name="description" content="Portafolio de Luis Sosa, Frontend Developer con 3+ años de experiencia en React Native y React." />
-  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('portfolio-theme');
+        if (saved === 'dark' || saved === 'light') document.documentElement.dataset.theme = saved;
+      } catch (e) {}
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <nav>
-    <div class="nav-content">
-      <span class="logo">LS</span>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <nav class="topbar" aria-label="Principal">
+    <div class="topbar-inner">
+      <a class="monogram" href="#inicio" aria-label="Inicio">LS</a>
       <ul>
+        <li><a href="#habilidades">Stack</a></li>
         <li><a href="#experiencia">Experiencia</a></li>
         <li><a href="#proyectos">Proyectos</a></li>
         <li><a href="#formacion">Formación</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
       <button class="theme-toggle" type="button" aria-label="Activar modo oscuro" title="Activar modo oscuro">
-        <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
-        <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg>
+        <svg class="icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        <svg class="icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg>
       </button>
     </div>
   </nav>
 
-  <header>
-    <div class="header-content">
-      <div class="header-badge">Frontend Developer | React Native & React</div>
-      <h1>Luis Alberto <span>Sosa González</span></h1>
-      <p class="header-subtitle">
-        3+ años desarrollando aplicaciones móviles con React Native y aplicaciones web con React.
-        Responsable único del desarrollo móvil de una plataforma <strong>white-label multi-tenant</strong> de
-        40+ apps publicadas en Google Play y App Store, con despliegue automatizado por CI/CD.
-        Especializado en JavaScript y TypeScript. Ingeniero en TI titulado.
-      </p>
-      <div class="skills">
-        <span class="skill">React Native</span>
-        <span class="skill">React</span>
-        <span class="skill">TypeScript</span>
-        <span class="skill">JavaScript</span>
-        <span class="skill">HTML</span>
-        <span class="skill">CSS</span>
-        <span class="skill">Tailwind CSS</span>
-        <span class="skill">React Router</span>
-        <span class="skill">Firebase</span>
-        <span class="skill">Redux Toolkit</span>
-        <span class="skill">React Navigation</span>
-        <span class="skill">Fastlane</span>
-        <span class="skill">CI/CD</span>
-        <span class="skill">Git</span>
-        <span class="skill">i18next</span>
-        <span class="skill">Jest</span>
-        <span class="skill">Vitest</span>
-        <span class="skill">Sentry</span>
-        <span class="skill">Crashlytics</span>
-        <span class="skill">Node.js</span>
-        <span class="skill">Expo</span>
-        <span class="skill">REST APIs</span>
-        <span class="skill">Push Notifications</span>
-      </div>
-      <div class="header-links">
-        <a href="https://github.com/sosagonzales0409-max" target="_blank" class="btn btn-outline">GitHub</a>
-        <a href="https://www.linkedin.com/in/luis-sosa-reactnative" target="_blank" class="btn btn-outline">LinkedIn</a>
-        <a href="#contacto" class="btn btn-primary">Contacto</a>
+  <header class="hero" id="inicio">
+    <div class="hero-inner">
+      <article class="credential" aria-label="Credencial de desarrollador de Luis Alberto Sosa González">
+        <div class="credential-tilt">
+          <div class="cred-band">
+            <span> </span>
+            <span>Vigencia: 2023 a la fecha</span>
+          </div>
+          <div class="cred-body">
+            <div class="cred-photo" aria-hidden="true">LS</div>
+            <div class="cred-id">
+              <h1>Luis Alberto Sosa González</h1>
+              <p class="cred-role">Frontend Developer | React Native &amp; React</p>
+              <dl class="cred-fields">
+                <div><dt>Experiencia</dt><dd>3+ años</dd></div>
+                <div><dt>Plataforma</dt><dd>40+ apps en Google Play y App Store</dd></div>
+                <div><dt>Despliegue</dt><dd>De 3-4 días a ~7 h con CI/CD</dd></div>
+                <div><dt>Base</dt><dd>Tuxpan, Veracruz, trabajo remoto</dd></div>
+              </dl>
+            </div>
+            <div class="cred-verify">
+              <a class="qr" id="qr" href="https://www.linkedin.com/in/luis-sosa-reactnative" target="_blank" rel="noopener" aria-label="Abrir LinkedIn de Luis Sosa">
+                <span class="qr-fallback">linkedin.com/in/luis-sosa-reactnative</span>
+              </a>
+              <span class="seal">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+                Vigente
+              </span>
+            </div>
+          </div>
+          <span class="cred-sheen" aria-hidden="true"></span>
+        </div>
+      </article>
+
+      <div class="hero-text">
+        <p class="hero-summary">
+          3+ años desarrollando aplicaciones móviles con React Native.
+          Responsable único del desarrollo móvil de una plataforma <strong>white-label multi-tenant</strong> de
+          40+ apps publicadas en Google Play y App Store, con despliegue automatizado por CI/CD.
+          Desarrollo apps offline-first con Expo, TypeScript y SQLite, y aplicaciones web con React.
+          Especializado en JavaScript y TypeScript. Ingeniero en TIC titulado.
+        </p>
+        <div class="actions">
+          <a href="mailto:sosagonzales0409@gmail.com" class="btn btn-primary">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>
+            Escríbeme
+          </a>
+          <a href="https://www.linkedin.com/in/luis-sosa-reactnative" target="_blank" rel="noopener" class="btn">LinkedIn</a>
+          <a href="https://github.com/sosagonzales0409-max" target="_blank" rel="noopener" class="btn">GitHub</a>
+        </div>
       </div>
     </div>
   </header>
 
-  <main>
-    <section id="experiencia">
-      <h2>Experiencia</h2>
-      <p class="section-subtitle">Trayectoria profesional y logros técnicos</p>
-
-      <div class="experience-card">
-        <div class="exp-header">
-          <div>
-            <h3>React Native Developer</h3>
-            <span class="exp-company">Campus Móvil (Beehive Software)</span>
-          </div>
-          <span class="exp-date">2023 — Presente</span>
-        </div>
-        <ul class="exp-roles">
-          <li><strong>React Native Developer</strong> · 2024 — Presente</li>
-          <li><strong>Frontend Developer Intern</strong> · 2023</li>
-        </ul>
-        <ul class="exp-list">
-          <li>Diseñé e implementé el pipeline de CI/CD (Fastlane, Bitbucket Pipelines y Xcode Cloud) de una plataforma white-label multi-tenant con 40+ apps publicadas en App Store y Google Play: de 3-4 días de trabajo manual a un proceso automatizado de unas 7 horas</li>
-          <li>Único responsable del desarrollo móvil desde 2026, tras trabajar en equipo con otro desarrollador RN: nuevas funcionalidades, corrección de bugs en producción, gestión de las apps en las tiendas y proyectos Firebase por institución</li>
-          <li>Desarrollé un módulo de captura QR para terminales móviles (escaneo → API REST con sincronización en tiempo real)</li>
-          <li>Uso de Firebase Auth, Firestore, Cloud Messaging, Analytics, Storage y Crashlytics</li>
-          <li>Desarrollo y mantenimiento de una app con notificaciones push, chat en tiempo real, autenticación biométrica y firma digital</li>
-          <li>Soporte multi-idioma (EN/ES) con react-native-localization</li>
-          <li>Gestión de estado con Redux Toolkit, navegación con React Navigation y compatibilidad con texto escalable</li>
-          <li>Optimización de rendimiento: identificación de cuellos de botella en renderizado y estado, mejorando tiempos de carga y fluidez de navegación</li>
-          <li>Monitoreo de errores en producción con Sentry y Crashlytics</li>
-        </ul>
+  <main id="contenido">
+    <section class="sheet" id="habilidades" aria-labelledby="h-habilidades">
+      <div class="sheet-head">
+        <h2 id="h-habilidades">Habilidades</h2>
+        <p>Stack técnico para desarrollar, probar y publicar apps móviles y web</p>
       </div>
+      <dl class="stack">
+        <div class="stack-row">
+          <dt>Mobile</dt>
+          <dd>
+            <span class="chip">React Native (New Architecture)</span>
+            <span class="chip">Expo</span>
+            <span class="chip">Expo Router</span>
+            <span class="chip">EAS Build</span>
+            <span class="chip">React Navigation</span>
+            <span class="chip">Redux Toolkit</span>
+            <span class="chip">Context API</span>
+            <span class="chip">Push Notifications (FCM + Notifee)</span>
+            <span class="chip">Biometría</span>
+            <span class="chip">Cámara y QR</span>
+            <span class="chip">i18n (react-native-localization)</span>
+            <span class="chip">RevenueCat</span>
+          </dd>
+        </div>
+        <div class="stack-row">
+          <dt>Datos</dt>
+          <dd>
+            <span class="chip">SQLite</span>
+            <span class="chip">Drizzle ORM</span>
+            <span class="chip">TanStack Query</span>
+            <span class="chip">React Hook Form</span>
+            <span class="chip">Formik</span>
+            <span class="chip">Zod</span>
+            <span class="chip">Big.js</span>
+            <span class="chip">Migraciones y transacciones</span>
+            <span class="chip">Offline-first</span>
+          </dd>
+        </div>
+        <div class="stack-row">
+          <dt>Web</dt>
+          <dd>
+            <span class="chip">React</span>
+            <span class="chip">TypeScript</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">Tailwind CSS</span>
+            <span class="chip">Vite</span>
+            <span class="chip">i18next</span>
+          </dd>
+        </div>
+        <div class="stack-row">
+          <dt>Backend y cloud</dt>
+          <dd>
+            <span class="chip">Firebase Auth</span>
+            <span class="chip">Firestore</span>
+            <span class="chip">Firebase Cloud Messaging</span>
+            <span class="chip">Firebase Analytics</span>
+            <span class="chip">Firebase Storage</span>
+            <span class="chip">Node.js</span>
+            <span class="chip">REST APIs</span>
+          </dd>
+        </div>
+        <div class="stack-row">
+          <dt>DevOps y publicación</dt>
+          <dd>
+            <span class="chip">Fastlane</span>
+            <span class="chip">Bitbucket Pipelines</span>
+            <span class="chip">Xcode Cloud</span>
+            <span class="chip">Google Play Console</span>
+            <span class="chip">App Store Connect</span>
+            <span class="chip">Git (GitHub, Bitbucket)</span>
+            <span class="chip">Xcode</span>
+            <span class="chip">Android Studio</span>
+            <span class="chip">Postman</span>
+          </dd>
+        </div>
+        <div class="stack-row">
+          <dt>Calidad</dt>
+          <dd>
+            <span class="chip">Jest</span>
+            <span class="chip">Testing Library</span>
+            <span class="chip">Vitest</span>
+            <span class="chip">Sentry</span>
+            <span class="chip">Crashlytics</span>
+            <span class="chip">Accesibilidad móvil</span>
+            <span class="chip">Code reviews</span>
+            <span class="chip">Claude Code</span>
+          </dd>
+        </div>
+      </dl>
     </section>
 
-    <section id="proyectos">
-      <h2>Proyectos</h2>
-      <p class="section-subtitle">Proyectos personales que demuestran mi stack técnico</p>
+    <section class="sheet" id="experiencia" aria-labelledby="h-experiencia">
+      <div class="sheet-head">
+        <h2 id="h-experiencia">Experiencia</h2>
+        <p>Trayectoria profesional y logros técnicos</p>
+      </div>
+      <dl class="record">
+        <div><dt>Puesto</dt><dd>React Native Developer</dd></div>
+        <div><dt>Empresa</dt><dd>Campus Móvil (Beehive Software)</dd></div>
+        <div><dt>Periodo</dt><dd>2023 a la fecha</dd></div>
+      </dl>
+      <ol class="roles" aria-label="Roles">
+        <li><span>React Native Developer</span><span>2024 a la fecha</span></li>
+        <li><span>Frontend Developer Intern</span><span>2023</span></li>
+      </ol>
+      <ul class="achievements">
+        <li>Diseñé e implementé el pipeline de CI/CD (Fastlane, Bitbucket Pipelines y Xcode Cloud) de una plataforma white-label multi-tenant con 40+ apps publicadas en App Store y Google Play: de 3-4 días de trabajo manual a un proceso automatizado de unas 7 horas</li>
+        <li>Único responsable del desarrollo móvil desde 2026: mantenimiento y nuevas funcionalidades, gestión de las apps en las tiendas, proyectos Firebase por institución y corrección de fallas reportadas por usuarios, con monitoreo en Crashlytics y Sentry</li>
+        <li>Actualicé React Native y las dependencias de la app a versiones recientes para cumplir los requisitos de Apple y Google, corrigiendo las incompatibilidades</li>
+        <li>Implementé chat en tiempo real con Firebase que funciona sin conexión (guarda mensajes, fotos y archivos y los envía al reconectar) y notificaciones push FCM que llevan directo a la pantalla correspondiente</li>
+        <li>Implementé inicio de sesión biométrico (huella y reconocimiento facial) con borrado seguro de credenciales al cerrar sesión, y eliminé información sensible expuesta en la app</li>
+        <li>Implementé compatibilidad con texto escalable en toda la app, sin alterar la experiencia con el tamaño normal</li>
+        <li>Desarrollé la credencial digital con código QR y el lector para registrar la entrada y salida del personal</li>
+        <li>Optimicé el rendimiento corrigiendo cuellos de botella en renderizado y Redux y reemplazando librerías pesadas por alternativas más ligeras</li>
+        <li>Creé comandos de IA (Claude Code) que estandarizan el flujo de corrección de errores, QA, commits y entrega</li>
+      </ul>
+    </section>
 
-      <div class="projects-grid">
-        <article class="project-card">
-          <div class="project-header">
-            <h3>TaskFlow</h3>
-            <span class="project-badge">Web</span>
+    <section class="sheet" id="proyectos" aria-labelledby="h-proyectos">
+      <div class="sheet-head">
+        <h2 id="h-proyectos">Proyectos</h2>
+        <p>Proyectos personales que demuestran mi stack técnico</p>
+      </div>
+      <div class="registry">
+        <article class="entry">
+          <div class="entry-head">
+            <h3>LudyShop</h3>
+            <span class="status status-live">Prueba cerrada en Google Play</span>
           </div>
-          <p class="project-desc">
+          <p class="entry-kind">Mobile</p>
+          <p class="entry-desc">
+            Punto de venta offline-first para comercios: ventas de contado y a crédito con abonos,
+            inventario, compras, reportes y corte de día. Migraciones versionadas, escrituras
+            transaccionales y respaldo/restauración; probada con una semilla de un año (~31 000 ventas).
+          </p>
+          <ul class="entry-stack" aria-label="Tecnologías">
+            <li>React Native</li><li>JavaScript</li><li>SQLite</li><li>React Navigation</li><li>Context API</li>
+          </ul>
+          <div class="entry-links">
+            <a href="privacidad/LudyShop/">Política de privacidad</a>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>JustiPrecio</h3>
+            <span class="status status-live">Prueba interna en Google Play</span>
+          </div>
+          <p class="entry-kind">Mobile</p>
+          <p class="entry-desc">
+            App offline-first para costear recetas, calcular precios de venta y planear compras.
+            Motor de cálculo decimal, migraciones, respaldo, fichas para compartir como imagen
+            y suscripción Pro. 125 pruebas automatizadas.
+          </p>
+          <ul class="entry-stack" aria-label="Tecnologías">
+            <li>Expo</li><li>TypeScript</li><li>SQLite</li><li>Drizzle ORM</li><li>RevenueCat</li><li>EAS Build</li><li>Vitest</li>
+          </ul>
+          <div class="entry-links">
+            <span class="no-link">Sin enlace público mientras está en prueba interna</span>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>TaskFlow</h3>
+            <span class="status">En línea</span>
+          </div>
+          <p class="entry-kind">Web</p>
+          <p class="entry-desc">
             App web de gestión de tareas tipo Kanban con autenticación, sincronización
             en tiempo real, modo oscuro y multi-idioma. Desplegada en Vercel.
           </p>
-          <div class="project-stack">
-            <span>React</span>
-            <span>TypeScript</span>
-            <span>Tailwind CSS</span>
-            <span>Firebase</span>
-            <span>React Router</span>
-            <span>i18next</span>
-            <span>Vitest</span>
-          </div>
-          <div class="project-links">
-            <a href="https://taskflow-lake-five.vercel.app" target="_blank">Demo</a>
-            <a href="https://github.com/sosagonzales0409-max/taskflow" target="_blank">GitHub</a>
+          <ul class="entry-stack" aria-label="Tecnologías">
+            <li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>Firebase</li><li>React Router</li><li>i18next</li><li>Vitest</li>
+          </ul>
+          <div class="entry-links">
+            <a href="https://taskflow-lake-five.vercel.app" target="_blank" rel="noopener">Ver demo</a>
+            <a href="https://github.com/sosagonzales0409-max/taskflow" target="_blank" rel="noopener">Ver código</a>
           </div>
         </article>
 
-        <article class="project-card">
-          <div class="project-header">
-            <h3>App de punto de venta e inventario</h3>
-            <span class="project-badge">Mobile · En desarrollo</span>
-          </div>
-          <p class="project-desc">
-            App para tiendas locales: ventas de contado y a crédito con abonos, inventario
-            con alerta de stock bajo, productos a granel, compras a proveedores, reportes
-            con gráficas y corte de día.
-          </p>
-          <div class="project-stack">
-            <span>React Native</span>
-            <span>SQLite</span>
-            <span>React Navigation</span>
-          </div>
-          <div class="project-links">
-            <span class="no-link">En desarrollo</span>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-header">
-            <h3>NewsApp</h3>
-            <span class="project-badge">Mobile</span>
-          </div>
-          <p class="project-desc">
-            Lectora de noticias en React Native con 18 pruebas unitarias (Jest)
-            que cubren componentes, utilidades y flujos de datos de la app.
-          </p>
-          <div class="project-stack">
-            <span>React Native</span>
-            <span>Jest</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/sosagonzales0409-max/NewsApp" target="_blank">GitHub</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-header">
+        <article class="entry">
+          <div class="entry-head">
             <h3>RemindMe</h3>
-            <span class="project-badge">Mobile</span>
+            <span class="status status-repo">Repositorio</span>
           </div>
-          <p class="project-desc">
+          <p class="entry-kind">Mobile</p>
+          <p class="entry-desc">
             App de recordatorios con notificaciones locales programadas (Notifee) y
             obtención de token FCM. Sincronización en tiempo real con Firestore,
             soporte multi-idioma y persistencia offline.
           </p>
-          <div class="project-stack">
-            <span>React Native</span>
-            <span>Firebase</span>
-            <span>FCM</span>
-            <span>Notifee</span>
-            <span>i18n</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/sosagonzales0409-max/Remindme" target="_blank">GitHub</a>
+          <ul class="entry-stack" aria-label="Tecnologías">
+            <li>React Native</li><li>Firebase</li><li>FCM</li><li>Notifee</li><li>i18n</li>
+          </ul>
+          <div class="entry-links">
+            <a href="https://github.com/sosagonzales0409-max/Remindme" target="_blank" rel="noopener">Ver código</a>
           </div>
         </article>
 
-        <article class="project-card">
-          <div class="project-header">
-            <h3>DevTree</h3>
-            <span class="project-badge">Web · Proyecto de curso</span>
+        <article class="entry">
+          <div class="entry-head">
+            <h3>DailyNews</h3>
+            <span class="status status-repo">Repositorio</span>
           </div>
-          <p class="project-desc">
-            Proyecto full stack de un curso: API con autenticación JWT y MongoDB,
-            y cliente en React con validación y manejo de datos.
+          <p class="entry-kind">Mobile</p>
+          <p class="entry-desc">
+            Lector de noticias con la API de GNews: paginación, skeleton de carga, WebView
+            solo HTTPS y splash animada. 18 pruebas unitarias con Jest y Testing Library.
           </p>
-          <div class="project-stack">
-            <span>React</span>
-            <span>TypeScript</span>
-            <span>Node.js</span>
-            <span>Express</span>
-            <span>MongoDB</span>
-            <span>React Query</span>
-            <span>Tailwind CSS</span>
-          </div>
-          <div class="project-links">
-            <span class="no-link">Proyecto de curso</span>
+          <ul class="entry-stack" aria-label="Tecnologías">
+            <li>React Native</li><li>JavaScript</li><li>Jest</li><li>Testing Library</li>
+          </ul>
+          <div class="entry-links">
+            <a href="https://github.com/sosagonzales0409-max/NewsApp" target="_blank" rel="noopener">Ver código</a>
           </div>
         </article>
       </div>
     </section>
 
-    <section id="formacion">
-      <h2>Formación</h2>
-      <p class="section-subtitle">Educación y titulación</p>
-
-      <div class="experience-card">
-        <div class="exp-header">
-          <div>
-            <h3>Ingeniería en Tecnologías de la Información y Comunicación</h3>
-            <span class="exp-company">Instituto Tecnológico Superior de Álamo Temapache</span>
-          </div>
-          <span class="exp-date">2019 — 2024</span>
-        </div>
-        <ul class="exp-list">
-          <li>Titulado (ITIC)</li>
-          <li>Proyecto de titulación: desarrollo de aplicación móvil multiplataforma en React Native con enfoque en UX/UI y Firebase</li>
-        </ul>
+    <section class="sheet" id="formacion" aria-labelledby="h-formacion">
+      <div class="sheet-head">
+        <h2 id="h-formacion">Formación</h2>
+        <p>Educación y titulación</p>
       </div>
+      <dl class="record">
+        <div><dt>Carrera</dt><dd>Ingeniería en Tecnologías de la Información y Comunicación</dd></div>
+        <div><dt>Institución</dt><dd>Instituto Tecnológico Superior de Álamo Temapache</dd></div>
+        <div><dt>Periodo</dt><dd>2019 a 2024</dd></div>
+      </dl>
+      <ul class="achievements">
+        <li>Titulado (ITIC)</li>
+        <li>Proyecto de titulación: desarrollo de aplicación móvil multiplataforma en React Native con enfoque en UX/UI y Firebase</li>
+      </ul>
     </section>
 
-    <section id="contacto">
-      <h2>Contacto</h2>
-      <p class="section-subtitle">Disponible para oportunidades laborales remotas</p>
-
-      <div class="contact-links">
-        <a href="mailto:sosagonzales0409@gmail.com" class="contact-card">
-          <span class="contact-icon">✉</span>
-          <span class="contact-label">Email</span>
-          <span>sosagonzales0409@gmail.com</span>
+    <section class="sheet sheet-close" id="contacto" aria-labelledby="h-contacto">
+      <div class="sheet-head">
+        <h2 id="h-contacto">Contacto</h2>
+        <p>Abierto a propuestas remotas</p>
+      </div>
+      <div class="contact">
+        <a href="mailto:sosagonzales0409@gmail.com" class="contact-line contact-main">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>
+          <span class="contact-label">Correo</span>
+          <span class="contact-value">sosagonzales0409<wbr>@gmail.com</span>
         </a>
-        <a href="https://www.linkedin.com/in/luis-sosa-reactnative" target="_blank" class="contact-card">
-          <span class="contact-icon">in</span>
+        <a href="https://www.linkedin.com/in/luis-sosa-reactnative" target="_blank" rel="noopener" class="contact-line">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.2v.1M12 17v-6.5M12 13.2c0-1.6 1-2.7 2.4-2.7s2.1 1 2.1 2.6V17"/></svg>
           <span class="contact-label">LinkedIn</span>
-          <span>luis-sosa-reactnative</span>
+          <span class="contact-value">luis-sosa-reactnative</span>
         </a>
-        <a href="https://github.com/sosagonzales0409-max" target="_blank" class="contact-card">
-          <span class="contact-icon">GH</span>
+        <a href="https://github.com/sosagonzales0409-max" target="_blank" rel="noopener" class="contact-line">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
           <span class="contact-label">GitHub</span>
-          <span>sosagonzales0409-max</span>
+          <span class="contact-value">sosagonzales0409-max</span>
         </a>
       </div>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 Luis Alberto Sosa González — Frontend Developer | React Native & React</p>
+    <p>&copy; 2026 Luis Alberto Sosa González. Frontend Developer, React Native y React.</p>
   </footer>
-  <script>
-    (() => {
-      const root = document.documentElement;
-      const button = document.querySelector('.theme-toggle');
-      const saved = localStorage.getItem('portfolio-theme');
-      if (saved === 'dark') root.dataset.theme = 'dark';
-      button.addEventListener('click', () => {
-        const dark = root.dataset.theme !== 'dark';
-        root.dataset.theme = dark ? 'dark' : 'light';
-        localStorage.setItem('portfolio-theme', dark ? 'dark' : 'light');
-        const label = dark ? 'Activar modo claro' : 'Activar modo oscuro';
-        button.setAttribute('aria-label', label);
-        button.title = label;
-      });
-      if (saved === 'dark') {
-        button.setAttribute('aria-label', 'Activar modo claro');
-        button.title = 'Activar modo claro';
-      }
-    })();
-  </script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js" defer></script>
+  <script src="main.js" defer></script>
 </body>
 </html>
